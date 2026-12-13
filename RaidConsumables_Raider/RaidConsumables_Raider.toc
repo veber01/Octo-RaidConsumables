@@ -1,0 +1,13 @@
+## Interface: 11200
+## Title: RaidConsumables - Raider
+## Notes: Tracks class consumables in bags and saved bank snapshot.
+## Author: Happyness
+## Version: 0.4.2
+## Dependencies: !!!ClassicAPI
+## SavedVariables: RCRaiderDB
+Config.lua
+Core.lua
+Scanner.lua
+Bank.lua
+UI.lua
+Communication.lua

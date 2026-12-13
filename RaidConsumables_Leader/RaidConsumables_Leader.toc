@@ -1,0 +1,11 @@
+## Interface: 11200
+## Title: RaidConsumables - Leader
+## Notes: Requests and displays guild consumable reports.
+## Author: Happyness
+## Version: 0.4.2
+## Dependencies: !!!ClassicAPI
+## SavedVariables: RCLeaderDB
+Config.lua
+Core.lua
+Communication.lua
+UI.lua
